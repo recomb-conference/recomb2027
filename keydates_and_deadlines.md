@@ -30,8 +30,9 @@ title: Key Dates and Deadlines
 
 ## Registration
 
-- **Early Bird Registration deadline**: {{ site.deadlines.early_registration }}
-- **Late Registration**: {{ site.deadlines.late_registration }}
+- **Presenter registration deadline**: {{ site.deadlines.presenter_registration }}
+- **Early-Bird registration deadline**: {{ site.deadlines.early_registration }}
+- **Late registration**: {{ site.deadlines.late_registration }}
 
 ---
 
