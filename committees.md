@@ -32,6 +32,7 @@ page_class: committees-page
 #### Operations
 
 | Ezgi Ebren | Bilkent University |
+| Sian Brooks | University Health Network DATA |
 
 #### Industry Co-chairs
 
