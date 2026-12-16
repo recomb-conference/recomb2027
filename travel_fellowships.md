@@ -18,8 +18,7 @@ Q. "I have a poster presentation. Can I apply for a travel award?"
 
 Q. "What does the fellowship cover?"
 - The fellowships cover travel and accommodation expenses only. Any incidentals (food, taxi, phone charges, parking, tips, etc.) and expenditures exceeding the fellowship amount will not be covered.
-
-**Please note that, due to the increased number of presentations, conference registration will not be covered by the fellowships this year. Fellowship recipients must be registered for the conference to claim their fellowship. If you have not completed your registration by the presenter registration deadline, your fellowship will be offered to the next eligible applicant on the waitlist.**
+- **Please note that, due to the increased number of presentations, conference registration will not be covered by the fellowships this year. Fellowship recipients must be registered for the conference to claim their fellowship. If you have not completed your registration by the presenter registration deadline, your fellowship will be offered to the next eligible applicant on the waitlist.**
 
 Q. "I am traveling from CityC and flying to CityD after the conference. Is this OK?"
 - The travel award will fund flights to and from your hometown only. We cannot provide reimbursements for extended itineraries.
