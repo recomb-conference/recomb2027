@@ -30,6 +30,7 @@ Please submit a 250-word abstract of your poster that describes its primary resu
 *Select the "RECOMB 2027 Posters" track in the "Make a new submission" option.*
 
 * Early submissions will close on **{{ site.deadlines.poster_submission }}**. Acceptance notifications will be sent out on **{{ site.deadlines.poster_notification }}**.
+
 <!--
 * Late submissions will open following the early submission deadline and close on **{{ site.deadlines.late_poster_submission }}**. Acceptance notifications will be sent out on **{{ site.deadlines.late_poster_notification }}**. 
 
