@@ -37,8 +37,10 @@ Q. "How will I receive my funds?"
 
 ---
 
+ <!-- https://forms.gle/HgeCSDKkd66HY3NK6 -->
+ 
 <div style="text-align: center; margin-top: 2rem;">
-  <a href="https://forms.gle/HgeCSDKkd66HY3NK6"
+  <a href=""
      style="
        display: inline-block;
        padding: 12px 28px;
@@ -50,7 +52,8 @@ Q. "How will I receive my funds?"
        border-radius: 6px;
      "
      target="_blank">
-    RECOMB 2027 Travel Fellowships applications are now open.<br>Click here to apply!
+        Applications for the RECOMB 2027 Travel Fellowships will open shortly after the author notifications have been sent out.
+<!--    RECOMB 2027 Travel Fellowships applications are now open.<br>Click here to apply! -->
   </a>
 </div>
 
