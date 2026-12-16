@@ -44,13 +44,14 @@ page_class: committees-page
 
 ---
 
-## Posters Chair
+## Posters Co-chair
 
-TBA
+| [{{ site.team.posters_chair1 }}]({{ site.team.posters_chair1_url }}) | {{ site.team.posters_chair1_institute }} |
+
 
 ## Travel Fellowships Chair
 
-TBA
+| [{{ site.team.fellowships_chair }}]({{ site.team.fellowships_chair_url }}) | {{ site.team.fellowships_chair_institute }} |
 
 ---
 
