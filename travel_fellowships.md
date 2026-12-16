@@ -14,7 +14,7 @@ Please review the frequently asked questions about travel fellowships before you
 ## FAQ
 
 Q. "I have a poster presentation. Can I apply for a travel award?"
-- Travel awards are prioritized for students presenting their RECOMB 2026 papers at the conference. Unfortunately, due to limited funds, we do not have the opportunity to support poster presenters.
+- Travel awards are prioritized for students presenting their papers at the conference. Unfortunately, due to limited funds, we do not have the opportunity to support poster presenters.
 
 Q. "What does the fellowship cover?"
 - The fellowships cover travel and accommodation expenses only. Any incidentals (food, taxi, phone charges, parking, tips, etc.) and expenditures exceeding the fellowship amount will not be covered.
