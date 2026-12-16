@@ -37,7 +37,7 @@ Q. "How will I receive my funds?"
 
 ---
 
-Applications for the RECOMB 2027 Travel Fellowships will open shortly after the author notifications have been sent out.
+*Applications for the RECOMB 2027 Travel Fellowships will open shortly after the author notifications have been sent out.*
 
 <!--
 <div style="text-align: center; margin-top: 2rem;">
@@ -59,4 +59,4 @@ Applications for the RECOMB 2027 Travel Fellowships will open shortly after the 
 -->
 ---
 
-The application deadline is **February 1st, 2027, 23:59 AoE**, and the recipients will be informed of their awards by February 16th, 2027. For further questions, please contact the Travel Fellowships Chair [{{ site.team.travel_fellowship_chair }}](mailto:{{ site.team.travel_fellowship_chair_email }}).
+The application deadline is **February 1st, 2027, 23:59 AoE**, and the recipients will be informed of their awards by February 16th, 2027. For further questions, please contact the Travel Fellowships Chair [{{ site.team.fellowships_chair }}](mailto:{{ site.team.fellowships_chair_email }}).
