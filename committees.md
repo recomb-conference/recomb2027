@@ -64,11 +64,13 @@ page_class: committees-page
 
 #### RECOMB-CCB
 
-TBA
+| [Roland Schwarz](http://www.schwarzlab.de) | Berlin Institute for the Foundations of Learning and Data (BIFOLD) |
+| [Quaid Morris](https://www.mskcc.org/research/ski/labs/quaid-morris) | Memorial Sloan Kettering Cancer Center |
 
 #### RECOMB-CG
 
 TBA
+<!-- | []() | | -->
 
 #### RECOMB-Arch
 
@@ -77,10 +79,12 @@ TBA
 #### RECOMB-Genetics
 
 TBA
+<!-- | []() | | -->
 
 #### RECOMB-Privacy
 
 TBA
+<!-- | []() | | -->
 
 ---
 
