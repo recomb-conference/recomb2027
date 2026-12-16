@@ -44,7 +44,7 @@ page_class: committees-page
 
 ---
 
-## Posters Co-chair
+## Posters Co-chairs
 
 | [{{ site.team.posters_chair1 }}]({{ site.team.posters_chair1_url }}) | {{ site.team.posters_chair1_institute }} |
 
