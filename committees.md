@@ -108,16 +108,20 @@ TBA
 | Aritra Bose | IBM |
 | Christina Boucher | University of Florida |
 | Dongbo Bu | Institute of Computing Technology, Chinese Academy of Sciences |
+| Pablo G. Camara | University of Pennsylvania |
 | Francesco Casale | Helmholtz Munich |
 | Cedric Chauve | Simon Fraser University |
-| Hao Chen | University of Illinois Chicago |
 | Brian Chen | Lehigh University |
+| Hao Chen | University of Illinois Chicago |
 | Jianlin Cheng | University of Missouri Columbia |
 | Maria Chikina | University of Pittsburgh |
+| Uthsav Chitra | Princeton University |
 | Hoon Cho | Yale University |
 | A. Ercument Cicek | Bilkent University |
 | Lenore Cowen | Tufts University |
+| Jishnu Das | University of Pittsburgh |
 | Kapil Devkota | Duke University |
+| Jun Ding | McGill University |
 | Natnatee Dokmai | CMKL University |
 | Bruce Donald | Duke University |
 | Mingze Dong | Stanford University |
@@ -128,6 +132,7 @@ TBA
 | Xin Gao | King Abdullah University of Science and Technology |
 | Anthony Gitter | University of Wisconsin-Madison |
 | Vishaka Gopalan | National Cancer Institute |
+| Attila Gürsoy | Koc University |
 | Gamze Gursoy | University of Cambridge |
 | Faraz Hach | University of British Columbia and Vancouver Prostate Centre |
 | Iman Hajirasouliha | Cornell University |
@@ -136,6 +141,7 @@ TBA
 | Brian Hie | Stanford University |
 | Fereydoun Hormozdiari | University of California, Davis |
 | Bo Huang | University of California, San Francisco |
+| Sorin Istrail | Brown University |
 | Chirag Jain | Indian Institute of Science |
 | Wengong Jin | Northeastern University |
 | Bowen Jing | Divergence Labs |
@@ -147,6 +153,7 @@ TBA
 | Tal Korem | Columbia University |
 | David Koslicki | Pennsylvania State University |
 | Mehmet Koyutürk | Case Western Reserve University |
+| Spencer Krieger | Carnegie Mellon University |
 | Smita Krishnaswamy | Yale University |
 | Gregory Kucherov | CNRS/LIGM |
 | Anshul Kundaje | Stanford University |
@@ -157,11 +164,12 @@ TBA
 | Wei Vivian Li | University of California, Riverside |
 | Kevin Lin | University of Washington |
 | Stefano Lonardi | UC Riverside |
+| Jose Lugo-Martinez | Carnegie Mellon University |
 | Yunan Luo | Georgia Institute of Technology |
-| Jian Ma | Carnegie Mellon University |
-| Wenxiu Ma | University of California Riverside |
 | Cong Ma | University of Michigan |
+| Jian Ma | Carnegie Mellon University |
 | Jianzhu Ma | Tsinghua University |
+| Wenxiu Ma | University of California Riverside |
 | Ahmed Mahfouz | Leiden University Medical Center |
 | Bill Majoros | Duke University |
 | Veli Mäkinen | University of Helsinki |
@@ -169,7 +177,7 @@ TBA
 | Paul Medvedev | Pennsylvania State University |
 | Siavash Mirarab | University of California, San Diego |
 | Erin Molloy | University of Maryland, College Park |
-| Onur Mutlu | ETH Zurich & Carnegie Mellon University |
+| Vikas Nanda | Rutgers University |
 | Giri Narasimhan | Florida International University |
 | Sumaiya Nazeen | Harvard Medical School |
 | Rahul Nihalani | Unravel Biosciences |
@@ -185,8 +193,8 @@ TBA
 | Yann Ponty | CNRS/LIX, Polytechnique |
 | Victoria Popic | Broad Institute |
 | Aditya Pratapa | Duke University |
-| Teresa Przytycka | National Center of Biotechnology Information |
 | Pawel Przytycki | Boston University |
+| Teresa Przytycka | National Center of Biotechnology Information |
 | Elior Rahmani | Stanford University |
 | Ben Raphael | Princeton University |
 | Knut Reinert | FU Berlin |
@@ -203,10 +211,11 @@ TBA
 | Roded Sharan | Tel Aviv University |
 | Tetsuo Shibuya | University of Tokyo |
 | Kana Shimizu | Waseda University |
-| Rohit Singh | Duke University |
-| Ritambhara Singh | Brown University |
 | Mona Singh | Princeton University |
+| Ritambhara Singh | Brown University |
+| Rohit Singh | Duke University |
 | Sanju Sinha | Sanford Burnham Prebys Medical Discovery Institute |
+| Samuel Sledzieski | MIT |
 | Sagi Snir | University of Haifa |
 | Jens Stoye | Bielefeld University |
 | Fengzhu Sun | University of Southern California |
@@ -215,12 +224,14 @@ TBA
 | Lipi Thukral | CSIR-IGIB, Delhi |
 | Alexandru I. Tomescu | University of Helsinki |
 | Tamir Tuller | Tel Aviv University |
+| Daniel Tward | UCLA |
+| Jaideep Vaidya | Rutgers University |
 | Fabio Vandin | University of Padova |
 | Martin Vingron | Max Planck Institut fuer molekulare Genetik |
 | Jérôme Waldispühl | McGill University |
-| Yijie Wang | Indiana University |
-| Xiaowo Wang | Tsinghua University |
 | Sheng Wang | University of Washington |
+| Xiaowo Wang | Tsinghua University |
+| Yijie Wang | Indiana University |
 | Tandy Warnow | University of Illinois at Urbana-Champaign |
 | Sebastian Will | Ecole Polytechnique |
 | Yufeng Wu | University of Connecticut |
@@ -233,15 +244,16 @@ TBA
 | Yun William Yu | Carnegie Mellon University |
 | Hamim Zafar | IIT Kanpur |
 | Jianyang Zeng | Westlake University |
-| Yi Zhang | Duke University |
-| Shaojie Zhang | University of Central Florida |
-| Martin Zhang | Carnegie Mellon University |
-| Ran Zhang | University of North Carolina - Chapel Hill |
-| Sai Zhang | Yale University |
 | Chi Zhang | Oregon Health and Science University |
 | Louxin Zhang | National University of Singapore |
-| Xiuwei Zhang | Georgia Institute of Technology |
+| Martin Zhang | Carnegie Mellon University |
+| Nancy Zhang | University of Pennsylvania |
+| Ran Zhang | University of North Carolina - Chapel Hill |
 | Ruochi Zhang | Broad Institute |
+| Sai Zhang | Yale University |
+| Shaojie Zhang | University of Central Florida |
+| Xiuwei Zhang | Georgia Institute of Technology |
+| Yi Zhang | Duke University |
 | Jie Zheng | ShanghaiTech University |
 | Degui Zhi | UTHealth Houston |
 | Xin Maizie Zhou | Vanderbilt University |
