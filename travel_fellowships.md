@@ -58,4 +58,11 @@ Q. "How will I receive my funds?"
 -->
 ---
 
+The RECOMB 2027 travel fellowships are based on the availability of funds from NSF and ISMB.
+
+If you plan to book your air travel and conference registration prior to the fellowship announcement, please consider the following:
+
+  - Fly America Act Compliance: The Fly America Act (49 U.S.C. § 40118) requires air travel funded by the U.S. government to use U.S.-flag air carriers unless a specific exception applies. Please ensure you book your travel with a U.S.-flag air carrier.
+  - Registration: Please register for the conference as an ISCB member before the early registration deadline.
+
 The application deadline is **February 1st, 2027, 23:59 AoE**, and the recipients will be informed of their awards by February 16th, 2027. For further questions, please contact the Travel Fellowships Chair [{{ site.team.fellowships_chair }}](mailto:{{ site.team.fellowships_chair_email }}).
