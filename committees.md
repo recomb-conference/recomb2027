@@ -177,6 +177,7 @@ TBA
 | Paul Medvedev | Pennsylvania State University |
 | Siavash Mirarab | University of California, San Diego |
 | Erin Molloy | University of Maryland, College Park |
+| Quaid Morris | Memorial Sloan Kettering Cancer Center |
 | Vikas Nanda | Rutgers University |
 | Giri Narasimhan | Florida International University |
 | Sumaiya Nazeen | Harvard Medical School |
